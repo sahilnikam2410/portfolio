@@ -155,9 +155,10 @@ export default function Backdrop() {
           type="button"
           onClick={takeUpOffer}
           data-print="hide"
-          /* Clear of the brief button, which centres itself along the bottom
-             of a phone and sat straight on top of this one. */
-          className="fixed bottom-20 left-4 z-[71] border border-[var(--edge-strong)] bg-[var(--surface-raised)] px-4 py-3 text-[11px] uppercase tracking-[0.16em] text-[var(--color-acid)] backdrop-blur-sm lg:bottom-4"
+          /* Desktop only. On a phone it stacked with the brief button over
+             the reading column, and a WebGL scene is the last thing a
+             recruiter on mobile data needs offered. */
+          className="fixed bottom-4 left-4 z-[71] hidden border border-[var(--edge-strong)] bg-[var(--surface-raised)] px-4 py-3 text-[11px] uppercase tracking-[0.16em] text-[var(--color-acid)] backdrop-blur-sm lg:block"
         >
           enable 3D scene
         </button>

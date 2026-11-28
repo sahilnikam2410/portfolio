@@ -748,6 +748,15 @@ body::after {
   animation: anim-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--anim-delay, 0s);
 }
+/* Phones: no fade. On slow mobile data the staggered opacity cascade left
+   the role line, tagline and CTAs blank for a second or more after the name
+   landed. Same fix as the headline: motion only, text painted from frame one. */
+@media (max-width: 767px) {
+  .anim-rise {
+    animation-name: rise;
+    animation-delay: 0s;
+  }
+}
 @keyframes anim-rise {
   from {
     opacity: 0;

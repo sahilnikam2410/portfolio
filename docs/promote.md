@@ -50,7 +50,7 @@ the SIEM catches it.
 **Portfolio:** https://hackwithsahil.vercel.app · **Resume:** https://hackwithsahil.vercel.app/resume.json
 
 - SOC internship at ESCOSS LLP — deployed and administered Wazuh, implemented Splunk
-- Certified across all five SevenMentors SOC modules: Networking, Linux, CEH, WAPT, Python
+- Certified across all five SevenMentors SOC modules: Networking, Linux, Ethical Hacking (CEH syllabus), WAPT, Python
 - Founder & security lead, Vrikaan — phishing and scam detection at consumer scale
 - B.Tech CSE, Sandip University, 2026 — CGPA 8.53
 

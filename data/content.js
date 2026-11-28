@@ -17,7 +17,7 @@ export const identity = {
   resumeUrl: '/resumes/Sahil_Nikam_SOC_Analyst.pdf',
   bio: [
     'B.Tech Computer Science graduate (Sandip University, 2026, CGPA 8.53) working across SOC operations and offensive security. Three-month SOC Analyst internship at ESCOSS LLP deploying and administering Wazuh, implementing Splunk, and building integrations that centralised log collection across Windows and Linux endpoints.',
-    'Certified across all five modules of the SevenMentors SOC Analyst Program — Networking, Linux, CEH, WAPT and Python for SOC. The work I care about is the loop: run a controlled red-team technique in an owned lab, map it to MITRE ATT&CK, then check whether the detection stack actually fired — and write the rule when it did not.',
+    'Certified across all five modules of the SevenMentors SOC Analyst Program — Networking, Linux, Ethical Hacking (CEH syllabus), Web Application Penetration Testing and Python for SOC. The work I care about is the loop: run a controlled red-team technique in an owned lab, map it to MITRE ATT&CK, then check whether the detection stack actually fired — and write the rule when it did not.',
     'Founder and security lead at Vrikaan, an AI threat-detection platform covering phishing and scam detection, real-time monitoring and dark-web exposure scanning. Recognised in "The Cyber 50 — India\'s Elite Founders List" by Indian Startup Times.',
   ],
 };
@@ -75,7 +75,7 @@ export const skills = [
   },
   {
     group: 'Offensive / VAPT',
-    evidence: 'CEH + WAPT certified — SevenMentors',
+    evidence: 'Ethical Hacking (CEH syllabus) + WAPT modules — SevenMentors',
     items: [
       'Web app penetration testing',
       'Vulnerability assessment',
@@ -326,7 +326,7 @@ export const coverage = [
 ];
 
 export const certs = [
-  { name: 'SOC Analyst Program — all 5 modules', issuer: 'SevenMentors Pvt. Ltd.', year: 'Networking · Linux · CEH · WAPT · Python' },
+  { name: 'SOC Analyst Program — all 5 modules', issuer: 'SevenMentors Pvt. Ltd.', year: 'Networking · Linux · Ethical Hacking (CEH syllabus) · WAPT · Python' },
   { name: 'Cybersecurity Analyst Job Simulation', issuer: 'TATA / Forage', year: '2024' },
   { name: 'Cybersecurity', issuer: 'Tech Mahindra Foundation / Skill India', year: '2024' },
   { name: 'IT Security Foundations: Network Security', issuer: 'LinkedIn Learning', year: '2025' },
@@ -550,24 +550,6 @@ export const terminalBoot = [
  *   date      ISO, used for ordering
  */
 export const feed = [
-  {
-    platform: 'linkedin',
-    // A daily series, so this is one card that moves rather than a hundred
-    // that accumulate. Bump the day and the url as it goes.
-    // A running series. day/of drive the progress line on the card; bump
-    // the day and the url as it goes.
-    series: '100 Days of SOC',
-    day: 3,
-    of: 100,
-    title: '100 Days of SOC — day 3',
-    blurb:
-      'Learning in public, one SOC concept a day. Day three is who actually works inside a SOC: how L1, L2 and L3 split the work, and why a SOC is a set of responsibilities rather than a room full of dashboards.',
-    // tracking parameters stripped — utm_source, utm_medium and rcm identify
-    // the share, not the post
-    url: 'https://www.linkedin.com/posts/sahilnikam-soc_100daysofsoc-cybersecurity-soc-share-7502664782618124289-K22k/',
-    // decoded from the activity id: its high bits are a millisecond timestamp
-    date: '2026-09-07',
-  },
   {
     platform: 'vrikaan',
     title: 'Vrikaan is live',
